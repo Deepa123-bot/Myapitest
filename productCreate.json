@@ -1,0 +1,7 @@
+{
+  "title": "Test Product",
+  "price": 100,
+  "description": "Nthng",
+  "categoryId": 1,
+  "images": ["https://placehold.co/600x400"]
+}
